@@ -1,0 +1,1737 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11" ],
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11"
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "7",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "75",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "69",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "77",
+    "type" : "owl:Class"
+  }, {
+    "id" : "92",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "en" : "ImplantableDevice"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "HeartMate 3 LVAD, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate3LVAD",
+        "en" : "HeartMate 3 LVAD"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Portico Transcatheter Heart Valve, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "Portico_Transcatheter_Heart_Valve",
+        "en" : "Portico Transcatheter Heart Valve"
+      }
+    } ],
+    "comment" : {
+      "en" : "Medical device intended to be part/total introduce in human body"
+    },
+    "id" : "3",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "subClasses" : [ "9", "10" ],
+    "comment" : {
+      "en" : "An incident reported involving a medical device"
+    },
+    "id" : "8"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "en" : "ActiveDevice"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "ACUITY X4 Quadripolar LV Lead medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "ACUITY_X4_Quadripolar_LV_Lead",
+        "en" : "ACUITY X4 Quadripolar LV Lead"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Micra AV Transcatheter Pacing System, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "Micra_AV_Transcatheter_Pacing_System",
+        "en" : "Micra AV Transcatheter Pacing System"
+      }
+    } ],
+    "comment" : {
+      "en" : "Medical device active"
+    },
+    "id" : "11",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "en" : "Infection Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by Infection"
+    },
+    "id" : "15",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "en" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Patient Harm (Injury RISK)"
+      },
+      "labels" : {
+        "IRI-based" : "Patient_Harm",
+        "en" : "Patient Harm"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk caused by Injury"
+    },
+    "id" : "22",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "en" : "Safety Alert"
+    },
+    "comment" : {
+      "en" : "Safety Alert to users"
+    },
+    "id" : "25",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "en" : "User Notice"
+    },
+    "comment" : {
+      "en" : "Notice issued to users with update information"
+    },
+    "id" : "1",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "subClasses" : [ "37", "38", "32", "15", "36", "34", "24", "22", "29", "27" ],
+    "comment" : {
+      "en" : "Risk catagorized acording the event terminology."
+    },
+    "id" : "6"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RadiationRisk",
+      "en" : "Radiaction Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by Radiaction"
+    },
+    "id" : "24",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "19",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "en" : "Competent Authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Agence nationale de sÃ©curitÃ© du mÃ©dicamen"
+      },
+      "labels" : {
+        "IRI-based" : "Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)",
+        "en" : "ANSM"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Rijksinstituut voor Volksgezondheid en Milieu"
+      },
+      "labels" : {
+        "IRI-based" : "Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)",
+        "en" : "RIVM"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Bundesinstitut fÃ¼r Arzneimittel und Medizinprodukte"
+      },
+      "labels" : {
+        "IRI-based" : "Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)",
+        "en" : "BfArM"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Medicines and Healthcare products Regulatory Agency"
+      },
+      "labels" : {
+        "IRI-based" : "Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)",
+        "en" : "MHRA"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Health Products Regulatory Authority"
+      },
+      "labels" : {
+        "IRI-based" : "Health_Products_Regulatory_Authority_(HPRA)",
+        "en" : "HPRA"
+      }
+    } ],
+    "comment" : {
+      "en" : "Competent Authority who charge of supervising medical devices"
+    },
+    "id" : "47"
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "48",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "50",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "41",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "51",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "7",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosisDevice",
+      "en" : "In Vitro Diagnosis Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "PROGENSA PCA3 Assay invitro medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "PROGENSA_PCA3_Assay",
+        "en" : "PROGENSA PCA3 Assay"
+      }
+    } ],
+    "comment" : {
+      "en" : "Device regulated under EU 2017/746(IVDR)"
+    },
+    "id" : "56",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "en" : "Software Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by Software"
+    },
+    "id" : "38",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "en" : "Material Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by material"
+    },
+    "id" : "34",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContaminationRisk",
+      "en" : "Contamination Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by Contamination"
+    },
+    "id" : "32",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosisRisk",
+      "en" : "Diagnosis Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Diagnostic Error (Diagnostic RISK)"
+      },
+      "labels" : {
+        "IRI-based" : "Diagnostic_Error",
+        "en" : "Diagnostic Error"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk caused by Diagnosis"
+    },
+    "id" : "27",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Medical device company"
+      },
+      "labels" : {
+        "IRI-based" : "Medtronic_plc",
+        "en" : "Medtronic plc"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "German company"
+      },
+      "labels" : {
+        "IRI-based" : "Siemens_Healthineers_AG",
+        "en" : "Siemens Healthineers AG"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Siemens_Healthineers",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Siemens_Healthineers",
+        "en" : "Dbpedia:Siemens_Healthineers"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Worldwide developer, manufacturer and marketer of medical devices"
+      },
+      "labels" : {
+        "IRI-based" : "Boston_Scientific_Corporation",
+        "en" : "Boston Scientific Corporation"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Swiss-French pharmaceutical company"
+      },
+      "labels" : {
+        "IRI-based" : "Roche_Diagnostics_GmbH",
+        "en" : "Roche Diagnostics GmbH"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Philips",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Philips",
+        "en" : "Dbpedia:Philips"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Multination Netherlands company"
+      },
+      "labels" : {
+        "IRI-based" : "Philips_Medical_Systems",
+        "en" : "Philips Medical Systems"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Medtronic",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Medtronic",
+        "en" : "Dbpedia:Medtronic"
+      }
+    } ],
+    "comment" : {
+      "en" : "Legal person/company responsible for the design, manufacture and CE in a medical device"
+    },
+    "id" : "44"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "ACUITY X4 Quadripolar LV Lead medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "ACUITY_X4_Quadripolar_LV_Lead",
+        "en" : "ACUITY X4 Quadripolar LV Lead"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "STELLAREX Drug-Coated Balloon, singleUse medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "STELLAREX_Drug-Coated_Balloon",
+        "en" : "STELLAREX Drug-Coated Balloon"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Micra AV Transcatheter Pacing System, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "Micra_AV_Transcatheter_Pacing_System",
+        "en" : "Micra AV Transcatheter Pacing System"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "HeartMate 3 LVAD, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate3LVAD",
+        "en" : "HeartMate 3 LVAD"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Portico Transcatheter Heart Valve, medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "Portico_Transcatheter_Heart_Valve",
+        "en" : "Portico Transcatheter Heart Valve"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "PROGENSA PCA3 Assay invitro medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "PROGENSA_PCA3_Assay",
+        "en" : "PROGENSA PCA3 Assay"
+      }
+    } ],
+    "subClasses" : [ "11", "65", "3", "56" ],
+    "comment" : {
+      "en" : "Any medical device registered in EUDAMED"
+    },
+    "id" : "4"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CybersecurityRisk",
+      "en" : "Cybersecurity Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by Cybersecurity"
+    },
+    "id" : "29",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDR",
+      "en" : "IVDR"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Highest risk IVDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassD",
+        "en" : "Class D"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Lowest risk IVDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassA",
+        "en" : "Class A"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Low risk IVDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassB",
+        "en" : "Class B"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "High risk IVDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassC",
+        "en" : "Class C"
+      }
+    } ],
+    "comment" : {
+      "en" : "RiskClass defined by the IVDR"
+    },
+    "id" : "17",
+    "superClasses" : [ "14" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "en" : "SingleUse Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "STELLAREX Drug-Coated Balloon, singleUse medical dispositive"
+      },
+      "labels" : {
+        "IRI-based" : "STELLAREX_Drug-Coated_Balloon",
+        "en" : "STELLAREX Drug-Coated Balloon"
+      }
+    } ],
+    "comment" : {
+      "en" : "Medical device for use on a single patient"
+    },
+    "id" : "65",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InterferenceRisk",
+      "en" : "Interference Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Device Performance (Interference Risk)"
+      },
+      "labels" : {
+        "IRI-based" : "Device_Performance",
+        "en" : "Device Performance"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk caused by Interference"
+    },
+    "id" : "37",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "en" : "InSitu Correction"
+    },
+    "comment" : {
+      "en" : "Fix on  already deployed devices."
+    },
+    "id" : "75",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDR",
+      "en" : "MDR"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Mid risk MDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIa",
+        "en" : "Class IIa"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Mid-High risk MDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIb",
+        "en" : "Class IIb"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Lowst risk MDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassI",
+        "en" : "Class I"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Highest risk MDR class"
+      },
+      "labels" : {
+        "IRI-based" : "ClassIII",
+        "en" : "Class III"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk class defined by the MDR"
+    },
+    "id" : "13",
+    "superClasses" : [ "14" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "en" : "Risk Class"
+    },
+    "subClasses" : [ "17", "13" ],
+    "comment" : {
+      "undefined" : "Regulatory risk class assigned to device"
+    },
+    "id" : "14"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "55",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "58",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "83",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "64",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "87",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "67",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "en" : "Corrective Action"
+    },
+    "subClasses" : [ "1", "77", "75", "25" ],
+    "comment" : {
+      "en" : "Corrective Action implemented by the manufacturer to delete a risk"
+    },
+    "id" : "2"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RegulatoryFramework",
+      "en" : "Regulatory Framework"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "European medical devices regulation"
+      },
+      "labels" : {
+        "IRI-based" : "2017/745",
+        "en" : "MDR EU 2017/745"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "InVitro diagnostic devices regulation"
+      },
+      "labels" : {
+        "IRI-based" : "2017/746",
+        "en" : "IVDR EU 2017/746"
+      }
+    } ],
+    "comment" : {
+      "en" : "European regulation for medical device or invitro"
+    },
+    "id" : "69"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfuctionRisk",
+      "en" : "Malfuction Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Device Failure (RISK)"
+      },
+      "labels" : {
+        "IRI-based" : "Device_Failure",
+        "en" : "Device Failure"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk caused by Malfuction"
+    },
+    "id" : "36",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "en" : "Near Miss Incident"
+    },
+    "comment" : {
+      "en" : "Incident that not inflict harm to the patient, but could have caused"
+    },
+    "id" : "9",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "en" : "Recall"
+    },
+    "comment" : {
+      "en" : "Withdraw device from the market"
+    },
+    "id" : "77",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Country",
+      "en" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://dbpedia.org/resource/Germany",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Germany",
+        "en" : "Dbpedia:Germany"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Ireland, European Country"
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "en" : "Ireland"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/France",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "France",
+        "en" : "Dbpedia:France"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Netherlands",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Netherlands",
+        "en" : "Dbpedia:Netherlands"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Boston_Scientific",
+      "baseIri" : "http://dbpedia.org/resource",
+      "comment" : {
+        "en" : "Worldwide developer, manufacturer and marketer of medical devices DBPEDIA"
+      },
+      "labels" : {
+        "IRI-based" : "Boston_Scientific",
+        "en" : "Dbpedia:Boston_Scientific"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "labels" : {
+        "IRI-based" : "Sweden",
+        "en" : "Sweden"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Netherlands, European Country"
+      },
+      "labels" : {
+        "IRI-based" : "Netherlands",
+        "en" : "Netherlands"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "France, European Country"
+      },
+      "labels" : {
+        "IRI-based" : "France",
+        "en" : "France"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany",
+      "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+      "comment" : {
+        "en" : "Germany, European Country"
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "en" : "Germany"
+      }
+    }, {
+      "iri" : "http://dbpedia.org/resource/Sweden",
+      "baseIri" : "http://dbpedia.org/resource",
+      "labels" : {
+        "IRI-based" : "Sweden",
+        "en" : "Dbpedia:Sweeden"
+      }
+    } ],
+    "comment" : {
+      "en" : "Country of European Union where the manufacturer is register"
+    },
+    "id" : "92"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "en" : "SeriousIncident"
+    },
+    "comment" : {
+      "en" : "Incident with serious hearth concerns"
+    },
+    "id" : "10",
+    "superClasses" : [ "8" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "5",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "12",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "18",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "40",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "43",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "20",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "66",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "68",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "73",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "86",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "88",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "90",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "91",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "0"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "severity",
+      "en" : "Severity"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Severity (low,medium,high,critical)"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "5"
+  }, {
+    "range" : "14",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "12"
+  }, {
+    "range" : "14",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "16"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "19",
+    "subproperty" : [ "20" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "18"
+  }, {
+    "range" : "6",
+    "domain" : "22",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "21"
+  }, {
+    "range" : "6",
+    "domain" : "24",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "23"
+  }, {
+    "range" : "6",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "26"
+  }, {
+    "range" : "6",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "28"
+  }, {
+    "range" : "6",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "30"
+  }, {
+    "range" : "6",
+    "domain" : "32",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "31"
+  }, {
+    "range" : "6",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "33"
+  }, {
+    "range" : "6",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "35"
+  }, {
+    "range" : "6",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "39"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "reportDate",
+      "en" : "ReportDate"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Date of the incident oficial reported"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "40"
+  }, {
+    "range" : "8",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "42"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "contactEmail",
+      "en" : "Contact Email"
+    },
+    "cardinality" : "1",
+    "domain" : "44",
+    "comment" : {
+      "en" : "Contact email of the manufacturer"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "43"
+  }, {
+    "range" : "6",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "46"
+  }, {
+    "range" : "8",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "49"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "en" : "isImplantable"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "True if the the device is intended to be introduced into the body"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "55",
+    "label" : {
+      "IRI-based" : "eventDate",
+      "en" : "Event Date"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Date of the adverse event"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasIdentifiedRisk",
+      "en" : "Has Identified Risk"
+    },
+    "superproperty" : [ "18" ],
+    "domain" : "4",
+    "comment" : {
+      "en" : "Join device with one or more several risks identified in clinical evaluation"
+    },
+    "attributes" : [ "object" ],
+    "id" : "20"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "58",
+    "label" : {
+      "IRI-based" : "intendedPurpose",
+      "en" : "intendedPurpose"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "medical purpose declared by manufactured"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "57"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "44",
+    "label" : {
+      "IRI-based" : "ismanufacturedBy",
+      "en" : "IsManufacturedBy"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Legal Manufacturer on the European market"
+    },
+    "attributes" : [ "object" ],
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "50",
+    "label" : {
+      "IRI-based" : "isReusable",
+      "en" : "IsReusable"
+    },
+    "domain" : "19",
+    "comment" : {
+      "en" : "True if it's reusable"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "60"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "actionDate",
+      "en" : "actionDate"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Date of FCSA launched"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "61"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "outcome",
+      "en" : "Outcome"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Clinical outcome the incident"
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "67",
+    "label" : {
+      "IRI-based" : "probability",
+      "en" : "Probability"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Probability of ocurrence (low,mid, hight)"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "66"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "69",
+    "label" : {
+      "IRI-based" : "followsframework",
+      "en" : "Follows Framework"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "indicate eropean regulatory framework applies in the device"
+    },
+    "attributes" : [ "object" ],
+    "id" : "68"
+  }, {
+    "range" : "4",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "70"
+  }, {
+    "range" : "4",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "71"
+  }, {
+    "range" : "4",
+    "domain" : "56",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "2",
+    "label" : {
+      "IRI-based" : "triggers",
+      "en" : "Triggers"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "States that an incident triggered one or more"
+    },
+    "attributes" : [ "object" ],
+    "id" : "73"
+  }, {
+    "range" : "2",
+    "domain" : "75",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "74"
+  }, {
+    "range" : "2",
+    "domain" : "77",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "76"
+  }, {
+    "range" : "4",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "78"
+  }, {
+    "range" : "2",
+    "domain" : "25",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy",
+    "inverse" : "73",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "TrigeredBy",
+      "en" : "Trigered By"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "FSCA relates the incident that caused it"
+    },
+    "attributes" : [ "object" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "Has Risk Class"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Assign regulation risk class of a device"
+    },
+    "attributes" : [ "object" ],
+    "id" : "81"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "83",
+    "label" : {
+      "IRI-based" : "isActive",
+      "en" : "isActive"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "True if its active"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "82"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "regulatedBy",
+      "en" : "Regulated By"
+    },
+    "domain" : "44",
+    "comment" : {
+      "en" : "Join manufacturer with NCA that supervises it"
+    },
+    "attributes" : [ "object" ],
+    "id" : "84"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "reportedFor",
+      "en" : "ReportedFor"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Join incident report to the specific device"
+    },
+    "attributes" : [ "object" ],
+    "id" : "85"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "87",
+    "label" : {
+      "IRI-based" : "patientAge",
+      "en" : "Patient Age"
+    },
+    "domain" : "8",
+    "comment" : {
+      "en" : "Age (years) of the patient"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "86"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "48",
+    "label" : {
+      "IRI-based" : "devicesAffected",
+      "en" : "Devices affected"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Number of devices units affected by corrective action"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "88"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "51",
+    "label" : {
+      "IRI-based" : "status",
+      "en" : "Status"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Current stante \"open/close\""
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "44",
+    "label" : {
+      "IRI-based" : "ismanufacturedBy",
+      "en" : "IsManufacturedBy"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Legal Manufacturer on the European market"
+    },
+    "attributes" : [ "someValues", "object" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn",
+    "baseIri" : "http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "locatedIn",
+      "en" : "LocatedIn"
+    },
+    "domain" : "44",
+    "comment" : {
+      "en" : "Country where manufacturer is registered"
+    },
+    "attributes" : [ "object" ],
+    "id" : "91"
+  } ]
+}

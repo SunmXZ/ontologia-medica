@@ -1,0 +1,880 @@
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/2000/01/rdf-schema#comment> "FSCA relates the incident that caused it"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#TrigeredBy> <http://www.w3.org/2000/01/rdf-schema#label> "Trigered By"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.w3.org/2000/01/rdf-schema#comment> "indicate eropean regulatory framework applies in the device"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.w3.org/2000/01/rdf-schema#label> "Follows Framework"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Join device with one or more several risks identified in clinical evaluation"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasIdentifiedRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Has Identified Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Assign regulation risk class of a device"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Has Risk Class"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal Manufacturer on the European market"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.w3.org/2000/01/rdf-schema#label> "IsManufacturedBy"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "Country where manufacturer is registered"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> <http://www.w3.org/2000/01/rdf-schema#label> "LocatedIn"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Join manufacturer with NCA that supervises it"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#regulatedBy> <http://www.w3.org/2000/01/rdf-schema#label> "Regulated By"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor> <http://www.w3.org/2000/01/rdf-schema#comment> "Join incident report to the specific device"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportedFor> <http://www.w3.org/2000/01/rdf-schema#label> "ReportedFor"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> <http://www.w3.org/2000/01/rdf-schema#comment> "States that an incident triggered one or more"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> <http://www.w3.org/2000/01/rdf-schema#label> "Triggers"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date of FCSA launched"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#actionDate> <http://www.w3.org/2000/01/rdf-schema#label> "actionDate"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> <http://www.w3.org/2000/01/rdf-schema#comment> "Contact email of the manufacturer"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Email"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of devices units affected by corrective action"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "Devices affected"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date of the adverse event"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#eventDate> <http://www.w3.org/2000/01/rdf-schema#label> "Event Date"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#comment> "medical purpose declared by manufactured"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#label> "intendedPurpose"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/2000/01/rdf-schema#comment> "True if its active"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> <http://www.w3.org/2000/01/rdf-schema#label> "isActive"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "True if the the device is intended to be introduced into the body"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "isImplantable"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> <http://www.w3.org/2000/01/rdf-schema#comment> "True if it's reusable"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> <http://www.w3.org/2000/01/rdf-schema#label> "IsReusable"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Clinical outcome the incident"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#outcome> <http://www.w3.org/2000/01/rdf-schema#label> "Outcome"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/2000/01/rdf-schema#comment> "Age (years) of the patient"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#patientAge> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Age"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/2000/01/rdf-schema#comment> "Probability of ocurrence (low,mid, hight)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#probability> <http://www.w3.org/2000/01/rdf-schema#label> "Probability"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date of the incident oficial reported"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#reportDate> <http://www.w3.org/2000/01/rdf-schema#label> "ReportDate"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/2000/01/rdf-schema#comment> "Severity (low,medium,high,critical)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#severity> <http://www.w3.org/2000/01/rdf-schema#label> "Severity"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/2000/01/rdf-schema#comment> "Current stante \"open/close\""@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#status> <http://www.w3.org/2000/01/rdf-schema#label> "Status"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device active"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ActiveDevice"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "Competent Authority who charge of supervising medical devices"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "Competent Authority"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Contamination"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective Action implemented by the manufacturer to delete a risk"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> <http://www.w3.org/2000/01/rdf-schema#comment> "Country of European Union where the manufacturer is register"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> <http://www.w3.org/2000/01/rdf-schema#label> "Country"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Cybersecurity"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Any medical device registered in EUDAMED"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Diagnosis"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnosis Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> <http://www.w3.org/2000/01/rdf-schema#comment> "RiskClass defined by the IVDR"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device intended to be part/total introduce in human body"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ImplantableDevice"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "Fix on  already deployed devices."@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "InSitu Correction"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Device regulated under EU 2017/746(IVDR)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnosis Device"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident reported involving a medical device"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Infection"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Injury"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Interference"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Interference Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk class defined by the MDR"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> <http://www.w3.org/2000/01/rdf-schema#label> "MDR"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Malfuction"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfuction Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#contactEmail> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal person/company responsible for the design, manufacture and CE in a medical device"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by material"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident that not inflict harm to the patient, but could have caused"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss Incident"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Radiaction"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Radiaction Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "Withdraw device from the market"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "European regulation for medical device or invitro"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory Framework"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk catagorized acording the event terminology."@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory risk class assigned to device" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "Safety Alert to users"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Incident> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+_:genid3 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#triggers> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident with serious hearth concerns"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "SeriousIncident"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device for use on a single patient"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "SingleUse Device"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Risk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk caused by Software"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CorrectiveAction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "Notice issued to users with update information"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://dbpedia.org/resource/Boston_Scientific
+<http://dbpedia.org/resource/Boston_Scientific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Boston_Scientific> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://dbpedia.org/resource/Boston_Scientific> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> .
+<http://dbpedia.org/resource/Boston_Scientific> <http://www.w3.org/2000/01/rdf-schema#comment> "Worldwide developer, manufacturer and marketer of medical devices DBPEDIA"@en .
+<http://dbpedia.org/resource/Boston_Scientific> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Boston_Scientific"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation
+# 
+# http://dbpedia.org/resource/France
+<http://dbpedia.org/resource/France> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/France> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://dbpedia.org/resource/France> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France> .
+<http://dbpedia.org/resource/France> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:France"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France
+# 
+# http://dbpedia.org/resource/Germany
+<http://dbpedia.org/resource/Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://dbpedia.org/resource/Germany> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany> .
+<http://dbpedia.org/resource/Germany> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Germany"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany
+# 
+# http://dbpedia.org/resource/Hoffmann-La_Roche
+<http://dbpedia.org/resource/Hoffmann-La_Roche> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Hoffmann-La_Roche> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH> .
+<http://dbpedia.org/resource/Hoffmann-La_Roche> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Hoffmann"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH
+# 
+# http://dbpedia.org/resource/Ireland
+<http://dbpedia.org/resource/Ireland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Ireland> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland> .
+<http://dbpedia.org/resource/Ireland> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Ireland"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland
+# 
+# http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Medtronic"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc
+# 
+# http://dbpedia.org/resource/Netherlands
+<http://dbpedia.org/resource/Netherlands> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Netherlands> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://dbpedia.org/resource/Netherlands> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands> .
+<http://dbpedia.org/resource/Netherlands> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Netherlands"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands
+# 
+# http://dbpedia.org/resource/Philips
+<http://dbpedia.org/resource/Philips> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Philips> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://dbpedia.org/resource/Philips> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> .
+<http://dbpedia.org/resource/Philips> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Philips"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems
+# 
+# http://dbpedia.org/resource/Siemens_Healthineers
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG> .
+<http://dbpedia.org/resource/Siemens_Healthineers> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Siemens_Healthineers"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG
+# 
+# http://dbpedia.org/resource/Sweden
+<http://dbpedia.org/resource/Sweden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Sweden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://dbpedia.org/resource/Sweden> <http://www.w3.org/2002/07/owl#sameAs> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden> .
+<http://dbpedia.org/resource/Sweden> <http://www.w3.org/2000/01/rdf-schema#label> "Dbpedia:Sweeden"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://dbpedia.org/resource/Boston_Scientific> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Cardiac resynchronization therapy lead" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/2000/01/rdf-schema#comment> "ACUITY X4 Quadripolar LV Lead medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ACUITY_X4_Quadripolar_LV_Lead> <http://www.w3.org/2000/01/rdf-schema#label> "ACUITY X4 Quadripolar LV Lead"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> <http://www.w3.org/2000/01/rdf-schema#comment> "Worldwide developer, manufacturer and marketer of medical devices"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Boston_Scientific_Corporation> <http://www.w3.org/2000/01/rdf-schema#label> "Boston Scientific Corporation"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA> <http://www.w3.org/2000/01/rdf-schema#comment> "Lowest risk IVDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassA> <http://www.w3.org/2000/01/rdf-schema#label> "Class A"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB> <http://www.w3.org/2000/01/rdf-schema#comment> "Low risk IVDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassB> <http://www.w3.org/2000/01/rdf-schema#label> "Class B"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC> <http://www.w3.org/2000/01/rdf-schema#comment> "High risk IVDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC> <http://www.w3.org/2000/01/rdf-schema#label> "Class C"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#IVDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD> <http://www.w3.org/2000/01/rdf-schema#comment> "Highest risk IVDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassD> <http://www.w3.org/2000/01/rdf-schema#label> "Class D"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI> <http://www.w3.org/2000/01/rdf-schema#comment> "Lowst risk MDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "Class I"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "Highest risk MDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Class III"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#comment> "Mid risk MDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIa"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MDR> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#comment> "Mid-High risk MDR class"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIb"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#MalfuctionRisk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure> <http://www.w3.org/2000/01/rdf-schema#comment> "Device Failure (RISK)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Failure> <http://www.w3.org/2000/01/rdf-schema#label> "Device Failure"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InterferenceRisk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance> <http://www.w3.org/2000/01/rdf-schema#comment> "Device Performance (Interference Risk)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device_Performance> <http://www.w3.org/2000/01/rdf-schema#label> "Device Performance"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#DiagnosisRisk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error> <http://www.w3.org/2000/01/rdf-schema#comment> "Diagnostic Error (Diagnostic RISK)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Diagnostic_Error> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Error"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France> <http://www.w3.org/2000/01/rdf-schema#comment> "France, European Country"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#France> <http://www.w3.org/2000/01/rdf-schema#label> "France"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany> <http://www.w3.org/2000/01/rdf-schema#comment> "Germany, European Country"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Germany> <http://www.w3.org/2000/01/rdf-schema#label> "Germany"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://dbpedia.org/resource/Medtronic> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Ventricular assist device for end-stage heart failure" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/2000/01/rdf-schema#comment> "HeartMate 3 LVAD, medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#HeartMate3LVAD> <http://www.w3.org/2000/01/rdf-schema#label> "HeartMate 3 LVAD"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland> <http://www.w3.org/2000/01/rdf-schema#comment> "Ireland, European Country"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Ireland> <http://www.w3.org/2000/01/rdf-schema#label> "Ireland"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device company"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> <http://www.w3.org/2000/01/rdf-schema#label> "Medtronic plc"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://dbpedia.org/resource/Medtronic> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medtronic_plc> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Leadless cardiac pacemaker for atrioventricular synchrony" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/2000/01/rdf-schema#comment> "Micra AV Transcatheter Pacing System, medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Micra_AV_Transcatheter_Pacing_System> <http://www.w3.org/2000/01/rdf-schema#label> "Micra AV Transcatheter Pacing System"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands> <http://www.w3.org/2000/01/rdf-schema#comment> "Netherlands, European Country"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Netherlands> <http://www.w3.org/2000/01/rdf-schema#label> "Netherlands"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InVitroDiagnosisDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassC> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Urine-based prostate cancer diagnosis assay" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/2000/01/rdf-schema#comment> "PROGENSA PCA3 Assay invitro medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#PROGENSA_PCA3_Assay> <http://www.w3.org/2000/01/rdf-schema#label> "PROGENSA PCA3 Assay"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#InjuryRisk> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm> <http://www.w3.org/2000/01/rdf-schema#comment> "Patient Harm (Injury RISK)"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Patient_Harm> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Harm"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> <http://www.w3.org/2000/01/rdf-schema#comment> "Multination Netherlands company"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> <http://www.w3.org/2000/01/rdf-schema#label> "Philips Medical Systems"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ImplantableDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIII> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Transcatheter aortic valve replacement (TAVI)" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/2000/01/rdf-schema#comment> "Portico Transcatheter Heart Valve, medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/2000/01/rdf-schema#label> "Portico Transcatheter Heart Valve"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH> <http://www.w3.org/2000/01/rdf-schema#comment> "Swiss-French pharmaceutical company"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Roche_Diagnostics_GmbH> <http://www.w3.org/2000/01/rdf-schema#label> "Roche Diagnostics GmbH"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#SingleUseDevice> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#followsframework> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#hasRiskClass> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ClassIIb> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://dbpedia.org/resource/Philips> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Philips_Medical_Systems> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#intendedPurpose> "Peripheral artery drug-coated angioplasty balloon" .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/2000/01/rdf-schema#comment> "STELLAREX Drug-Coated Balloon, singleUse medical dispositive"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#STELLAREX_Drug-Coated_Balloon> <http://www.w3.org/2000/01/rdf-schema#label> "STELLAREX Drug-Coated Balloon"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG> <http://www.w3.org/2000/01/rdf-schema#comment> "German company"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Siemens_Healthineers_AG> <http://www.w3.org/2000/01/rdf-schema#label> "Siemens Healthineers AG"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Country> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden> <http://www.w3.org/2000/01/rdf-schema#label> "Sweden"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Sweden> <http://www.w3.org/2000/01/rdf-schema#label> "Sweden, European Country"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> <http://www.w3.org/2000/01/rdf-schema#comment> "European medical devices regulation"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/745> <http://www.w3.org/2000/01/rdf-schema#label> "MDR EU 2017/745"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#RegulatoryFramework> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746> <http://www.w3.org/2000/01/rdf-schema#comment> "InVitro diagnostic devices regulation"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#2017/746> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR EU 2017/746"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)> <http://www.w3.org/2000/01/rdf-schema#comment> "Agence nationale de sÃ©curitÃ© du mÃ©dicamen"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Agence_nationale_de_sÃ©curitÃ©_du_mÃ©dicament_(ANSM)> <http://www.w3.org/2000/01/rdf-schema#label> "ANSM"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)> <http://www.w3.org/2000/01/rdf-schema#comment> "Bundesinstitut fÃ¼r Arzneimittel und Medizinprodukte"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Bundesinstitut_fÃ¼r_Arzneimittel_und_Medizinprodukte_(BfArM)> <http://www.w3.org/2000/01/rdf-schema#label> "BfArM"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/2000/01/rdf-schema#comment> "Health Products Regulatory Authority"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/2000/01/rdf-schema#label> "HPRA"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)> <http://www.w3.org/2000/01/rdf-schema#comment> "Medicines and Healthcare products Regulatory Agency"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Medicines_and_Healthcare_products_Regulatory_Agency_(MHRA)> <http://www.w3.org/2000/01/rdf-schema#label> "MHRA"@en .
+# 
+# http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#CompetentAuthority> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)> <http://www.w3.org/2000/01/rdf-schema#comment> "Rijksinstituut voor Volksgezondheid en Milieu"@en .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Rijksinstituut_voor_Volksgezondheid_en_Milieu_(RIVM)> <http://www.w3.org/2000/01/rdf-schema#label> "RIVM"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/m> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid10 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid10 <http://www.w3.org/2000/01/rdf-schema#comment> "Un dispositivo y es implantable, es un Implatable Device" .
+_:genid10 <http://www.w3.org/2000/01/rdf-schema#label> "S2" .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid10 <http://www.w3.org/2003/11/swrl#body> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid12 .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/m> .
+_:genid12 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid12 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ismanufacturedBy> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid14 .
+_:genid14 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid14 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid10 <http://www.w3.org/2003/11/swrl#head> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid16 .
+_:genid16 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid16 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid17 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid17 <http://www.w3.org/2000/01/rdf-schema#comment> "Un dispositivo y esta activo es un ActiveDevice" .
+_:genid17 <http://www.w3.org/2000/01/rdf-schema#label> "S3" .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid17 <http://www.w3.org/2003/11/swrl#body> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid19 .
+_:genid19 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid19 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid19 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isImplantable> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid21 .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid21 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#isActive> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid23 .
+_:genid23 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid23 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Device> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid17 <http://www.w3.org/2003/11/swrl#head> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid25 .
+_:genid25 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/d> .
+_:genid25 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#ActiveDevice> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid26 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid26 <http://www.w3.org/2000/01/rdf-schema#comment> "Si m es un fabricante y esta en algun sitio es un fabricante" .
+_:genid26 <http://www.w3.org/2000/01/rdf-schema#label> "S1" .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid26 <http://www.w3.org/2003/11/swrl#body> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid28 .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/c> .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/m> .
+_:genid28 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#locatedIn> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid30 .
+_:genid30 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/m> .
+_:genid30 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid26 <http://www.w3.org/2003/11/swrl#head> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid32 .
+_:genid32 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11/m> .
+_:genid32 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/sunm/ontologies/2026/3/untitled-ontology-11#Manufacturer> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
