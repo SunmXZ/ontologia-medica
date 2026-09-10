@@ -53,8 +53,9 @@ La ontología pasa la comprobación de consistencia con el razonador **Pellet** 
 
 | Archivo | Descripción |
 |---|---|
-| `medic_ontology_TTL.ttl` | Ontología en formato Turtle (archivo fuente) |
-| `docs/` | Documentación HTML generada con Widoco |
+| [`docs/ontology.ttl`](docs/ontology.ttl) | Ontología en formato Turtle |
+| [`docs/ontology.owl`](docs/ontology.owl) | Ontología en formato RDF/XML |
+| `docs/` | Documentación HTML navegable, generada con Widoco |
 
 ## Contexto
 
