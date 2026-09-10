@@ -1,34 +1,64 @@
-About Widoco output
-===================
-The purpose of Widoco is to reuse and integrate existing tools for documentation, plus the set of features listed below:
-* Separation of the sections of your html page so you can write them independently and replace only those needed.
-* Automatic annotation in RDF-a of the html produced.
-* Association of a provenance page which includes the history of your vocabulary (W3C PROV-O compliant).
-* Metadata extraction from the ontology plus the means to complete it on the fly when generating your ontology.
-* Guidelines on the main sections that your document should have and how to complete them.
+# Ontología de Dispositivos Médicos de Alto Riesgo (MDR/IVDR)
 
-Widoco will create 3 different folders:
-|
-|-provenance (a folder including an html and RDF serialization of how the documentation page was created)
-|-resources (folder with the different resources)
-|-sections (folder with the different sections of the documentation, separated for easy editing. Just edit one and the main page will be updated)
+Ontología OWL que modela información sobre dispositivos médicos de alto riesgo y de diagnóstico in vitro dentro del marco regulatorio europeo (Reglamentos **MDR** y **IVDR**), incluyendo fabricantes, clases de riesgo, incidentes notificados y acciones correctivas de seguridad (FSCA).
 
-Completing ontology metadata.
-===================
-Widoco uses the ontology metadata to update a configuration file. If you complete that configuration file (ended up widoco.conf), the tool will enhance your html with additional details, such as how to cite the document, previous revisions, icons with the licence, etc.
+**Documentación navegable**: [`docs/index-en.html`](docs/index-en.html) — generada con [Widoco](https://github.com/dgarijo/Widoco).
 
-Browser issues
-==========
-The result of executing Widoco is an html file. We have tested it in Mozilla, IE and Chrome, and when the page is stored in a server all the browsers work correctly. If you view the file locally, we recommend you to use Mozilla Firefox (or Internet Explorer, if you must). Google Chrome will not show the contents correctly, as it doesn't allow  XMLHttpRequest without HTTP. If you want to view the page locally with Google Chrome you have two possibilities:
+## Propósito
 
-a) Place the file in a server and access it via its URL (for example, put it in dropbox and access through its public url).
+Permitir el intercambio de información sobre dispositivos médicos entre fabricantes, autoridades regulatorias, hospitales y profesionales sanitarios de forma estructurada, sin ambigüedad y con trazabilidad.
 
-b) Execute Chrome with the following commands :
+Casos de uso contemplados:
 
-(WIN) chrome.exe --allow-file-access-from-files,
+- Un hospital consulta qué dispositivos de su inventario tienen incidencias activas o acciones correctivas en curso.
+- Una agencia nacional agrega incidencias por fabricante, clase de riesgo o tipo de dispositivo.
 
-(OSX) open /Applications/Google\ Chrome.app/ --args --allow-file-access-from-files
+## Preguntas que la ontología permite responder
 
-(UNX) /usr/bin/google-chrome --allow-file-access-from-files
+- ¿Qué dispositivos están registrados y a qué clase de riesgo MDR/IVDR pertenecen?
+- ¿Qué fabricante es responsable de cada dispositivo?
+- ¿Qué incidentes están vinculados a un dispositivo y qué riesgos implican?
+- ¿Qué acciones correctivas siguen activas y cuáles se han completado?
 
-Do you have a problem? open an issue at https://github.com/dgarijo/Widoco
+## Contenido del modelo
+
+| Elemento | Cantidad |
+|---|---|
+| Clases | 31 |
+| Propiedades de objeto | 9 |
+| Propiedades de datos | 14 |
+| Instancias | 45 |
+| Reglas SWRL | 3 |
+| Enlaces a DBpedia (`sameAs`) | 10 |
+
+**Jerarquías principales**: `Device` (Active, Implantable, In Vitro Diagnosis, SingleUse), `Risk` (Material, Malfunction, Cybersecurity, Infection, Radiation, Software, Contamination, Diagnosis, Injury, Interference), `Incident` (Near Miss, Serious), `CorrectiveAction` (Recall, Safety Alert, In Situ Correction, User Notice), `RiskClass` (MDR, IVDR), `Manufacturer`, `CompetentAuthority`, `Country`.
+
+Incluye restricciones de cardinalidad (por ejemplo, un fabricante tiene exactamente un correo de contacto), reglas SWRL para inferencia automática de tipos de dispositivo, y enlaces `owl:sameAs` a **DBpedia** para fabricantes y países.
+
+## Tecnologías utilizadas
+
+- **Protégé** — modelado de la ontología
+- **OWL 2 / Turtle** — lenguaje de representación
+- **SWRL** — reglas de inferencia
+- **Pellet / HermiT** — razonamiento y validación de consistencia
+- **Widoco** — generación de la documentación
+- **WebVOWL** — visualización del grafo
+- **FOOPS!** — evaluación de principios FAIR
+
+## Validación
+
+La ontología pasa la comprobación de consistencia con el razonador **Pellet** sin clases mal categorizadas ni contradicciones.
+
+## Archivos
+
+| Archivo | Descripción |
+|---|---|
+| `medic_ontology_TTL.ttl` | Ontología en formato Turtle (archivo fuente) |
+| `docs/` | Documentación HTML generada con Widoco |
+
+## Contexto
+
+Proyecto realizado en la asignatura *Representación del Conocimiento* del Grado en Ingeniería Informática (UOC). El enunciado original se ha omitido por respeto a la propiedad intelectual de la universidad; este repositorio contiene únicamente el modelo, la documentación generada y las decisiones de diseño propias.
+
+---
+**Autor**: Manuel Membrilla Martinez — [LinkedIn](https://www.linkedin.com/in/mmembrillam)
